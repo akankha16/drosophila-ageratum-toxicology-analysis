@@ -1,0 +1,5 @@
+Group,Concentration_ppm,Mortality_Rate_Pct,RING_Time_Mean_sec,RING_Time_SD_sec,Climbing_Rate_Pct,Total_Protein_Mean_mg_mL,Total_Protein_SD_mg_mL,CAT_Activity_Mean,CAT_Activity_SD
+Control (0 ppm),0,0.0,6.6981,0.2317,100.0,3.6082,0.2783,0.007932718,0.00915
+A. conyzoides (20 ppm),20,0.0,13.9687,0.3534,100.0,6.1918,0.3828,0.000745983,0.00086
+A. conyzoides (60 ppm),60,0.0,20.1237,0.4118,92.8571,8.2627,0.3874,0.000638546,0.00073
+A. conyzoides (100 ppm),100,60.0,35.5943,0.3293,41.4285,6.8515,0.344,0.001230167,0.00123
